@@ -1,0 +1,127 @@
+body{
+	margin:0;
+	padding:0;
+	font-family: Calibri, sans-serif;
+}
+
+/* Background */
+body:before{
+	content:'';
+	position:fixed;
+
+	top:0;
+	left:0;
+
+	width:100%;
+	height:100%;
+
+	background:url(perpusmantep.jpeg);
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+
+	filter: blur(4px);
+	transform: scale(1.05);
+
+	z-index:-1;
+}
+
+/* Judul */
+h1{
+	text-align: center;
+	font-weight: 450;
+	color: #00ffcc;
+}
+
+/* Tulisan login */
+.tulisan_login{
+	text-align: center;
+	font-size: 12pt;
+	color: white;
+}
+
+/* Kotak login */
+.kotak_login{
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%,-50%);
+
+	width:400px;
+	padding:35px 25px;
+
+	background:rgba(0,0,0,0.65);
+	border-radius:35px;
+
+	color:white;
+
+	box-shadow:
+	0 0 10px rgba(0,255,255,0.5),
+	0 0 20px rgba(0,255,255,0.4),
+	0 0 40px rgba(0,255,255,0.3);
+
+	backdrop-filter: blur(5px);
+}
+/* Label */
+label{
+
+
+	font-size: 13pt;
+	color: red;
+}
+
+/* Input */
+.form_login{
+	box-sizing: border-box;
+	width: 100%;
+	padding: 12px;
+	font-size: 10pt;
+	margin-bottom: 25px;
+	border: none;
+	border-radius: 5px;
+}
+
+/* Tombol */
+.tombol_login{
+	background: #B8860B;
+	color: white;
+	font-size: 12pt;
+	width: 100%;
+	border: none;
+	border-radius: 50px;
+	padding: 12px;
+	position: relative;
+	overflow: hidden;
+	transition: 0.3s;
+}
+
+/* Hover tombol */
+.tombol_login:hover{
+	background: #FF8C00;
+	cursor: pointer;
+}
+
+/* Efek tombol */
+.tombol_login:before{
+	content:'';
+	position:absolute;
+	top:0;
+	left:-100px;
+	width:60px;
+	height:100%;
+	background: rgba(255,255,255,0.4);
+	transform: skewX(-20deg);
+	filter: blur(10px);
+	transition: 0.7s;
+}
+
+.tombol_login:hover:before{
+	left:120%;
+}
+
+/* Link */
+.link{
+	color: white;
+	text-decoration: none;
+	font-size: 10pt;
+}

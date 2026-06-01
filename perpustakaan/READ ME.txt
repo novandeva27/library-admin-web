@@ -1,0 +1,27 @@
+# Simple Library System
+
+Website administrasi perpustakaan sederhana untuk mengelola:
+
+- Data buku
+- Data peminjaman
+- Tanggal pengembalian
+- Perhitungan denda keterlambatan
+- Login admin
+
+## Tech Stack
+- PHP
+- MySQL
+- HTML
+- CSS
+
+## Cara Menjalankan
+1. Import database.sql ke MySQL
+2. Jalankan XAMPP
+3. Buka localhost/project
+
+## How TO Run 
+1. Copy project folder into htdocs
+2. Rename folder to "perpustakaan" (optional)
+3. Import database.sql
+4. Run XAMPP Apache & MySQL
+5. Open localhost/perpustakaan

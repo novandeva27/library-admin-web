@@ -1,0 +1,131 @@
+body{
+	margin:0;
+	padding:0;
+	font-family: Calibri;
+}
+body:before{
+	content:'';
+	position:fixed;
+	width:100vw;
+	height:100vh;
+	background: url(PINKY.jpg);
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size : cover;
+	-webkit-filter: blur(0px);
+	-moz-filter: blur(0px);
+}
+ 
+h1{
+	text-align: center;
+	/*ketebalan font*/
+	font-weight: 450;
+}
+ 
+.tulisan_login{
+	text-align: center;
+	/*membuat semua huruf menjadi kapital*/
+	text-transform: Consolas;
+	font-size: 12pt;
+}
+ 
+.kotak_login{
+	 position: absolute;
+	 top: 40%;
+	 Left: 100%;
+	 Right: 50%;
+	 transform: translate(-50%,-50%);
+	 width: 400px;
+	 height: 500px;
+	 box-sizing: border-box;
+	 background: rgba(0,0,0,.8);
+	 border-radius: 35px;
+	 margin: 80px auto;
+	 padding: 30px 20px;
+}
+ 
+label{
+	font-size: 13pt;
+}
+ 
+.form_login{
+	/*membuat lebar form penuh*/
+	box-sizing : border-box;
+	width: 100%;
+	padding: 10px;
+	font-size: 10pt;
+	margin-bottom: 30px;
+}
+ 
+.tombol_login{
+	background: #B8860B;
+	color: white;
+	font-size: 12pt;
+	width: 100%;
+	border: none; 
+	border-radius: 50px;
+	padding: 10px 30px;
+	
+}
+
+.tombol_login:focus{
+	outline: none;
+	
+}
+
+.tombol_login:before{
+	content:'';
+	display: block;
+	position: absolute;
+	background: rgba(255,255,255,.5);
+	width: 60px;
+	height:100%;
+	left:0;
+	top:0;
+	opacity: .5s;
+	filter: blur(30px);
+	transform: translateX(-130px) skewX(-15deg);
+
+}
+
+.tombol_login:after{
+	content:'';
+	display: block;
+	position: absolute;
+	background: rgba(255,255,255,.2);
+	width: 30px;
+	height:100%;
+	left:30px;
+	top:0;
+	opacity: .5s;
+	filter: blur(30px);
+	transform: translate(-100px) scaleX(-15deg);
+	
+}
+
+.tombol_login:hover{
+	background: 	#FF8C00;
+	cursor: pointer;
+
+}
+
+.tombol_login:hover:before{
+	transform: translateX(300px) skewX(-15deg);
+	opacity: .6;
+	transition: .7s;
+	
+}
+
+tombol_login:hover:after{
+	transform: translateX(300px) skewX(-15deg);
+	opacity: .1;
+	transition: .7s;
+}
+	
+	
+.link{
+	color: #232323;
+	text-decoration: none;
+	font-size: 10pt;
+}
